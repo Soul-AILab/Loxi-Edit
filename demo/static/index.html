@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Loxi-Edit · 动作映像工作台</title><link rel="stylesheet" href="/static/style.css"></head>
+<body>
+<aside>
+  <a class="brand" href="/">R<span>V</span>2V <small>STUDIO</small></a>
+  <div class="section-label">角色参考</div>
+  <label class="upload" id="uploadLabel"><span class="upload-icon">＋</span><strong>上传角色图片</strong><span>PNG / JPG / WebP · 最大 25 MB</span><input id="imageFile" type="file" accept="image/png,image/jpeg,image/webp"></label>
+  <div class="image-card"><div class="card-label">参考角色图片 <span>REFERENCE</span></div><div class="image-box"><img id="original" alt="上传的参考角色图片" hidden><span id="originalEmpty">你的角色，从这里开始</span></div></div>
+  <p id="imageStatus" role="status">等待上传参考角色图片</p>
+  <div class="sidebar-bottom"><span class="chip">4:3 横屏</span><span class="chip">24 FPS</span><p>参考图与录制文件保存在本机服务目录</p></div>
+</aside>
+<main>
+  <header><div><div class="eyebrow">REAL VIDEO TO VIDEO</div><h1>让角色，跟随你的动作。</h1><p>一张角色图，一段动作，生成你的专属影像。</p></div><div class="model"><span id="modelDot"></span><span id="modelStatus">连接服务中</span></div></header>
+  <div class="workflow"><span id="step1" class="active">01 上传角色</span><i></i><span id="step2">02 录制动作</span><i></i><span id="step3">03 生成影像</span></div>
+  <div class="workspace">
+    <section class="panel"><div class="panel-title"><h2>动作采集</h2><span class="tag" id="liveTag">CAMERA</span></div><div class="capture viewport"><video id="camera" autoplay muted playsinline></video><canvas id="captureCanvas" width="768" height="576" hidden></canvas><video id="recorded" controls playsinline hidden></video><div class="placeholder" id="cameraEmpty"><span class="placeholder-icon">◎</span><strong>准备好你的动作</strong><p>开启摄像头后，将以横屏 4:3 采集</p></div><div class="timer" id="timer" hidden>● 00:00</div></div><div class="panel-footer"><span>768 × 576 <b>·</b> 24 FPS</span><span>最长 5 分钟</span></div><div class="controls"><button id="enableCamera" class="secondary">开启摄像头</button><button id="disableCamera" class="secondary" disabled>关闭摄像头</button><button id="recordButton" disabled><span class="record-dot"></span>录制</button><button id="generateButton" class="primary" disabled>生成</button></div><p class="help">开启摄像头即可录制；关闭摄像头会停止采集并保留录像。角色图片就绪后点击「生成」。</p></section>
+    <section class="panel"><div class="panel-title"><h2>生成预览</h2><span class="tag">COMPARISON</span></div><div class="result viewport"><video id="result" controls playsinline hidden></video><div class="placeholder" id="resultEmpty"><span class="placeholder-icon">▤</span><strong>你的影像，即将在此呈现</strong><p>生成结果将同时展示原始动作与角色视频</p></div></div><div class="panel-footer"><span>采集视频 <b> / </b> 生成视频</span><a id="download" hidden download="loxi-edit-result.mp4">下载视频</a></div><div class="status-box"><span id="statusIcon">◌</span><div><strong id="taskTitle">等待创作</strong><p id="taskStatus" role="status" aria-live="polite">先上传角色图片，随后录制你的动作。</p></div></div><progress id="progress" max="100" value="0" hidden></progress></section>
+  </div>
+  <footer><span>LOXI-EDIT / MOTION WORKSPACE</span><span>固定分辨率 · 常驻模型 · 连续创作</span></footer>
+</main><script src="/static/app.js"></script>
+</body></html>

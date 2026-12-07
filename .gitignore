@@ -1,0 +1,33 @@
+# Python and editor caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Local configuration and certificates
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Model checkpoints and generated engines
+/checkpoints/
+/models/
+/Loxi-Edit/
+*.pth
+*.pt
+*.safetensors
+*.ckpt
+*.trt
+*.engine
+
+# Runtime uploads, outputs, and logs
+/demo/runtime/
+/outputs/
+/generated_videos/
+*.log
+*.mp4
+!assets/dance.mp4
