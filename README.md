@@ -119,14 +119,14 @@ python eval_loxi_edit.py \
   --ckpt_dir MODEL_PATH \
   --video assets/dance.mp4 \
   --image assets/girl_half.png \
-  --output 'decoder_768*576.mp4' \
+  --output output.mp4 \
   --mxfp8 --fuse_qkv \
   --once
 ```
 
 `--video` is the **driving video**, and `--image` is the **reference character image**. `--once` generates one result and exits; without it, the script repeats inference and writes to the same output path.
 
-The output contains the driving video on the **left** and the generated video on the **right**, using the input video's FPS. With `--height 832 --width 480`, each panel is 480×832 and the combined output is 960×832. The output filename is arbitrary: `decoder_768*576.mp4` does not set the resolution. Quotes preserve the literal `*` in the filename.
+The output contains the driving video on the **left** and the generated video on the **right**, using the input video's FPS. With `--height 832 --width 480`, each panel is 480×832 and the combined output is 960×832. 
 
 For a short validation run, add `--max-chunks 8`. Add `--dura_print` to print per-chunk encoding, denoising, and decoding times. The first run includes compilation and kernel warm-up; consider this when inspecting timings.
 
