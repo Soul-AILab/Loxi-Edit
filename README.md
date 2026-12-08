@@ -21,6 +21,12 @@
 
 This repository provides a file-based inference entry point and a browser demo for **Loxi-Edit**.
 
+<div align="center">
+  <video controls playsinline width="960" src="assets/Loxi-Edit_Promo_720p_v2.mp4"></video>
+</div>
+
+<!-- [Watch the Loxi-Edit showcase](assets/Loxi-Edit_Promo_720p_v2.mp4). -->
+
 ## ✨ Highlights
 
 - **Real-time character replacement:** Loxi-Edit sustains **41 FPS at 480×832 on four RTX PRO 6000 GPUs**, exceeding a 24 FPS input stream's frame rate while maintaining a **mean steady-state latency of 397 ms per frame** for live performance and interactive applications.
@@ -130,6 +136,14 @@ The table follows [`eval_loxi_edit.py`](eval_loxi_edit.py). Although the parser 
 The entry point currently selects CUDA directly and loads both noise models on that device. Use `CUDA_VISIBLE_DEVICES` to select a GPU if needed. The script reads the driving video before generation and exports the combined result afterward.
 
 ## 💻 Web Demo
+
+Watch the walkthrough below to see how to upload a reference image, record a driving performance, and generate the result.
+
+<div align="center">
+  <video controls playsinline width="960" src="assets/demopage.mp4"></video>
+</div>
+
+<!-- [Watch the Web Demo walkthrough](assets/demopage.mp4). -->
 
 Install the web dependencies in the same inference environment, then start the server:
 
