@@ -8,6 +8,7 @@
 
 **V1.0 Preview · December 2026**
 
+<a href="paper/Tech_Report_Loxi_Edit.pdf"><img src="https://img.shields.io/badge/Technical-Report-red" alt="Technical Report"></a>
 <a href="https://soul-ailab.github.io/loxi-edit/"><img src="https://img.shields.io/badge/Project-Page-green" alt="Project Page"></a>
 <a href="https://github.com/Soul-AILab/Loxi-Edit"><img src="https://img.shields.io/badge/GitHub-Code-blue" alt="Code"></a>
 <a href="https://huggingface.co/Soul-AILab/Loxi-Edit"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Models-yellow" alt="Model Weights"></a>
