@@ -2,7 +2,7 @@
 
 # Loxi-Edit: Real-Time Reference-Guided<br>Character Replacement for Live Video Streams
 
-**Dingcheng Zhen*<sup>✉</sup>* · Qian Qiao* · Bo Hu* · Tan Yu* · Xinsheng Wang<sup>✉</sup>
+**Dingcheng Zhen&#42;<sup>✉</sup> · Qian Qiao* · Bo Hu* · Tan Yu* · Xinsheng Wang<sup>✉</sup>
 
 \* Equal contribution. &nbsp; <sup>✉</sup> Corresponding authors.
 
