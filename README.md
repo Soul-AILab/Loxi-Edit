@@ -22,7 +22,7 @@
 This repository provides a file-based inference entry point and a browser demo for **Loxi-Edit**.
 
 <div align="center">
-  <video controls playsinline width="960" src="assets/Loxi-Edit_Promo_720p_v2.mp4"></video>
+  <video controls playsinline width="960" src="https://github.com/user-attachments/assets/e00db5de-5c59-4112-843a-6a8eb3bf36a3"></video>
 </div>
 
 <!-- [Watch the Loxi-Edit showcase](assets/Loxi-Edit_Promo_720p_v2.mp4). -->
@@ -140,7 +140,7 @@ The entry point currently selects CUDA directly and loads both noise models on t
 Watch the walkthrough below to see how to upload a reference image, record a driving performance, and generate the result.
 
 <div align="center">
-  <video controls playsinline width="960" src="assets/demopage.mp4"></video>
+  <video controls playsinline width="960" src="https://github.com/user-attachments/assets/f91e273c-ff3e-43a1-97d9-8e9e0dd15960"></video>
 </div>
 
 <!-- [Watch the Web Demo walkthrough](assets/demopage.mp4). -->
