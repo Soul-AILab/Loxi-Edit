@@ -51,21 +51,9 @@ Install SageAttention to enable FP8 attention kernels:
 
 ```bash
 git clone https://github.com/thu-ml/SageAttention.git
-(
-  cd SageAttention
-  git checkout v2.2.0
-  python setup.py install
-)
-```
-
-Optionally, install the modified SageAttention implementation used by SoulX-LiveAct:
-
-```bash
-git clone https://github.com/ZhiqiJiang/SageAttentionFusion.git
-(
-  cd SageAttentionFusion
-  python setup.py install
-)
+cd SageAttention
+git checkout v2.2.0
+python setup.py install
 ```
 
 #### Step 3: Install vLLM
@@ -74,16 +62,6 @@ Install vLLM for the FP8 GEMM path used when `--mxfp8` is omitted:
 
 ```bash
 pip install vllm==0.11.0
-```
-
-#### Step 4: Install LightVAE
-
-```bash
-git clone https://github.com/ModelTC/LightX2V
-(
-  cd LightX2V
-  python setup_vae.py install
-)
 ```
 
 The inference example below additionally requires `lightx2v_kernel` for `--mxfp8`. Install a build compatible with your GPU and CUDA/PyTorch environment that exposes `cutlass_scaled_mxfp8_mm` and `scaled_mxfp8_quant` in `lightx2v_kernel.gemm`; the LightVAE installation above does not replace this requirement.
