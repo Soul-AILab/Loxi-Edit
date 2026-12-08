@@ -16,14 +16,14 @@
 
 </div>
 
-**Edit** is a **1.3B, four-step autoregressive diffusion model** for real-time, reference-guided character replacement. It replaces the performer in a live video stream with a character from a single reference image—whether a realistic person, an anime character, or an animal—while preserving the performer's motion, expressions, and scene.
+**Loxi-Edit** is a **1.3B, four-step autoregressive diffusion model** for real-time, reference-guided character replacement. It replaces the performer in a live video stream with a character from a single reference image—whether a realistic person, an anime character, or an animal—while preserving the performer's motion, expressions, and scene.
 
-This repository provides a file-based inference entry point and a browser demo for **Loxi-Edit**, with **Edit** as the streaming model and **Edit-14B** as the offline model.
+This repository provides a file-based inference entry point and a browser demo for **Loxi-Edit**.
 
 ## ✨ Highlights
 
-- **Real-time character replacement:** Edit sustains **41 FPS at 480×832 on four RTX PRO 6000 GPUs**, exceeding a 24 FPS input stream's frame rate while maintaining a **mean steady-state latency of 397 ms per frame** for live performance and interactive applications.
-- **High-quality, temporally consistent results:** Edit preserves the driving performance and scene while maintaining the reference character's appearance over time. It achieves the highest MLLM-Scores among evaluated methods on both short- and long-video benchmarks (**4.397 / 4.372 out of 5**, 100 cases each), outperforming runner-up XMax by **0.097 / 0.167**. In a blind study on 30 selected clips, it receives a **64.4% first-choice share among three streaming methods**.
+- **Real-time character replacement:** Loxi-Edit sustains **41 FPS at 480×832 on four RTX PRO 6000 GPUs**, exceeding a 24 FPS input stream's frame rate while maintaining a **mean steady-state latency of 397 ms per frame** for live performance and interactive applications.
+- **High-quality, temporally consistent results:** Loxi-Edit preserves the driving performance and scene while maintaining the reference character's appearance over time. It achieves the highest MLLM-Scores among evaluated methods on both short- and long-video benchmarks (**4.397 / 4.372 out of 5**, 100 cases each), outperforming runner-up XMax by **0.097 / 0.167**. In a blind study on 30 selected clips, it receives a **64.4% first-choice share among three streaming methods**.
 - **Efficient autoregressive diffusion:** a **1.3B, four-step model** combines **Dual-Stream Asymmetric Attention** for motion conditioning with **Stage-Local Forcing** to reuse cleaner local history and **Cross-Timestep Fine-Tuning** to learn this dependency before distillation, supported by a progressive synthetic data pipeline.
 
 Visit the [project page](https://soul-ailab.github.io/loxi-edit/) for visual examples.
@@ -39,8 +39,8 @@ Run the following commands from the repository root. Replace `MODEL_PATH` with y
 Use a CUDA-enabled environment. The base [`requirements.txt`](requirements.txt) is copied from SoulX-LiveAct.
 
 ```bash
-conda create -n edit python=3.10
-conda activate edit
+conda create -n loxiedit python=3.10
+conda activate loxiedit
 pip install -r requirements.txt
 conda install -c conda-forge sox ffmpeg openssl -y
 ```
