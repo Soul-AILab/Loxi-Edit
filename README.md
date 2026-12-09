@@ -192,13 +192,14 @@ Use a single server worker so that the model is loaded once. Uploaded files and 
 ## 📚 Citation
 
 ```bibtex
-@misc{zhen2026loxiedit,
-  title        = {Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams},
-  author       = {Dingcheng Zhen and Qian Qiao and Bo Hu and Tan Yu and Xinsheng Wang},
-  year         = {2026},
-  month        = dec,
-  howpublished = {V1.0 Preview},
-  url          = {https://soul-ailab.github.io/loxi-edit/}
+@misc{zhen2026loxieditrealtimereferenceguidedcharacter,
+      title={Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams}, 
+      author={Dingcheng Zhen and Qian Qiao and Bo Hu and Tan Yu and Xinsheng Wang},
+      year={2026},
+      eprint={2612.12697},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2612.12697}, 
 }
 ```
 
